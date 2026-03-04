@@ -1,0 +1,11 @@
+{
+  "name": "stake-arena-platinum-arena-gpt1",
+  "version": "1.0.0",
+  "description": "Simulated earning/mining staking rig with admin controls",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
